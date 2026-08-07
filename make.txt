@@ -1,0 +1,1 @@
+copy /b CTF_GAMES.zip.001+CTF_GAMES.zip.002+CTF_GAMES.zip.003 CTF_GAMES.zip
